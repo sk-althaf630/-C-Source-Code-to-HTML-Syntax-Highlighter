@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>sample.c - Highlight</title>
+<style>
+body { font-family: monospace; background: #f9f9f9; }
+.line-number { color: #888; margin-right: 10px; }
+.KEYWORD { color: blue; font-weight: bold; }
+.IDENTIFIER { color: black; }
+.NUMBER_INT, .NUMBER_FLOAT, .NUMBER_HEX { color: orange; }
+.STRING_LITERAL, .CHAR_LITERAL { color: brown; }
+.COMMENT_SINGLE, .COMMENT_MULTI { color: green; font-style: italic; }
+.PREPROCESSOR_INCLUDE, .PREPROCESSOR_DEFINE, .PREPROCESSOR_OTHER { color: purple; }
+.OPERATOR_ARITHMETIC, .OPERATOR_LOGICAL, .OPERATOR_RELATIONAL, .OPERATOR_ASSIGNMENT, .OPERATOR_BITWISE { color: red; }
+.SEMICOLON, .COMMA, .PAREN, .BRACE, .BRACKET { color: gray; }
+.UNKNOWN { background: #ffcccc; color: black; }
+</style>
+</head>
+<body>
+<pre>
+<span class="line-number">   1</span> <span class="PREPROCESSOR_INCLUDE">#include <stdio.h></span>
+
+<span class="line-number">   2</span> <span class="PREPROCESSOR_DEFINE">#define MAX 100</span>
+
+<span class="line-number">   3</span> <span class="KEYWORD">int</span> <span class="IDENTIFIER">main</span><span class="PAREN">(</span><span class="PAREN">)</span>
+<span class="line-number">   4</span> <span class="BRACE">{</span>
+    <span class="line-number">   5</span> <span class="KEYWORD">int</span> <span class="IDENTIFIER">a</span> <span class="OPERATOR_ASSIGNMENT">=</span> <span class="NUMBER_INT">10</span><span class="SEMICOLON">;</span>
+    <span class="line-number">   6</span> <span class="KEYWORD">float</span> <span class="IDENTIFIER">b</span> <span class="OPERATOR_ASSIGNMENT">=</span> <span class="NUMBER_FLOAT">3.14</span><span class="SEMICOLON">;</span>
+    <span class="line-number">   7</span> <span class="KEYWORD">int</span> <span class="IDENTIFIER">h</span> <span class="OPERATOR_ASSIGNMENT">=</span> <span class="NUMBER_HEX">0xFF</span><span class="SEMICOLON">;</span>
+
+    <span class="line-number">   8</span> <span class="IDENTIFIER">a</span> <span class="OPERATOR_ASSIGNMENT">+=</span> <span class="NUMBER_INT">5</span><span class="SEMICOLON">;</span>
+    <span class="line-number">   9</span> <span class="IDENTIFIER">a</span><span class="OPERATOR_ARITHMETIC">--</span><span class="SEMICOLON">;</span>
+
+    <span class="line-number">  10</span> <span class="COMMENT_SINGLE">// Test comment</span>
+
+    <span class="line-number">  11</span> <span class="IDENTIFIER">printf</span><span class="PAREN">(</span><span class="STRING_LITERAL">"Hello World\n"</span><span class="PAREN">)</span><span class="SEMICOLON">;</span>
+
+    <span class="line-number">  12</span> <span class="KEYWORD">return</span> <span class="NUMBER_INT">0</span><span class="SEMICOLON">;</span>
+<span class="line-number">  13</span> <span class="BRACE">}</span>
+</pre>
+</body>
+</html>
